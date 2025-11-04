@@ -1,0 +1,15 @@
+[
+    {"name": "Fan (DC)", "power": 40, "hours": 8, "quantity": 1, "description": "Energy-efficient DC fan"},
+    {"name": "Fan (AC)", "power": 75, "hours": 8, "quantity": 1, "description": "Traditional AC motor fan"},
+    {"name": "LED Bulb", "power": 12, "hours": 6, "quantity": 1, "description": "12W LED bulb"},
+    {"name": "TV", "power": 100, "hours": 5, "quantity": 1, "description": "Standard LED TV"},
+    {"name": "Fridge (Medium)", "power": 150, "hours": 24, "quantity": 1, "description": "10 cu.ft fridge"},
+    {"name": "Fridge (Large)", "power": 250, "hours": 24, "quantity": 1, "description": "18 cu.ft fridge"},
+    {"name": "AC (1 Ton)", "power": 1200, "hours": 8, "quantity": 1, "description": "Inverter AC"},
+    {"name": "AC (1.5 Ton)", "power": 1800, "hours": 8, "quantity": 1, "description": "Non-inverter AC"},
+    {"name": "Washing Machine", "power": 500, "hours": 1, "quantity": 1, "description": "Automatic washer"},
+    {"name": "Juicer", "power": 300, "hours": 0.5, "quantity": 1, "description": "Kitchen appliance"},
+    {"name": "Blender", "power": 250, "hours": 0.5, "quantity": 1, "description": "Food blender"},
+    {"name": "Laptop", "power": 60, "hours": 6, "quantity": 1, "description": "15-inch laptop"},
+    {"name": "Mobile Charger", "power": 10, "hours": 4, "quantity": 1, "description": "Single phone charger"}
+]

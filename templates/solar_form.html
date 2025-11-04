@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Solar User: Enter Your Details</h2>
+<form id="solar-form">
+    <div class="mb-3">
+        <label for="capacity" class="form-label">Solar Capacity (kW)</label>
+        <input type="number" class="form-control" id="capacity" required>
+    </div>
+    <div class="mb-3">
+        <label for="daily-usage" class="form-label">Daily Usage Hours</label>
+        <input type="number" class="form-control" id="daily-usage" required>
+    </div>
+    <button type="submit" class="btn btn-success">Calculate</button>
+</form>
+<div id="results" class="mt-4" style="display: none;"></div>
+{% endblock %}

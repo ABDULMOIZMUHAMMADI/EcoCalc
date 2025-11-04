@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center">
+    <h1>Welcome to EcoCalc Estimator</h1>
+    <p>Estimate your energy usage, carbon footprint, and solar savings.</p>
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Grid User</h5>
+                    <p class="card-text">I use Local/Grid Electricity</p>
+                    <a href="/grid" class="btn btn-primary">Select</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Solar User</h5>
+                    <p class="card-text">I use Solar Energy</p>
+                    <a href="/solar" class="btn btn-success">Select</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

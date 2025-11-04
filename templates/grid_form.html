@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Grid User: Select Your Appliances</h2>
+<form id="grid-form">
+    <div id="appliances-list">
+        {% for appliance in appliances %}
+        <div class="appliance-item mb-3">
+            <label class="form-check-label">
+                <input type="checkbox" class="form-check-input appliance-checkbox" data-name="{{ appliance.name }}" data-power="{{ appliance.power }}" data-hours="{{ appliance.hours }}" data-description="{{ appliance.description }}">
+                {{ appliance.name }} ({{ appliance.power }}W, {{ appliance.hours }}h/day) - {{ appliance.description }}
+            </label>
+            <input type="number" class="form-control quantity" placeholder="Quantity" value="{{ appliance.quantity }}" min="0">
+        </div>
+        {% endfor %}
+    </div>
+    <button type="submit" class="btn btn-primary">Calculate</button>
+</form>
+<div id="results" class="mt-4" style="display: none;"></div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/chart.js') }}"></script>
+{% endblock %}
